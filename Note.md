@@ -1,4 +1,6 @@
 # IO模型
+参考文档https://www.cnblogs.com/yanguhung/p/10145755.html
+
 常见的IO模型有四种：
 1. 同步阻塞IO（Blocking IO）：即传统的IO模型。
 2. 同步非阻塞IO（Non-blocking IO）：默认创建的socket都是阻塞的，非阻塞IO要求socket被设置为NONBLOCK。注意这里所说的NIO并非Java的NIO（New IO）库。
